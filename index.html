@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Pods Dugee's: marcas, produtos e atendimento rápido pelo WhatsApp. Venda somente para maiores de 18 anos.">
+    <title>Pods Dugee's</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <a href="index.html#home" class="logo" aria-label="Pods Dugee's - Início">
+                <img src="img/simbolo.png" alt="Logo Pods Dugee's">
+            </a>
+            <nav class="navbar" aria-label="Menu principal">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#marcas">Marcas</a>
+                <a href="index.html#about">Sobre</a>
+                <a href="index.html#contato">Contato</a>
+            </nav>
+            <div class="header-actions">
+                <label class="search-box" for="search-input">
+                    <span aria-hidden="true">🔎</span>
+                    <input type="search" id="search-input" placeholder="Pesquisar..." autocomplete="off">
+                </label>
+            </div>
+        </section>
+    </header>
+    <main>
+        <div class="home-container">
+            <section id="home">
+                <div class="content">
+                    <span class="eyebrow">Pods originais • Atendimento rápido</span>
+                    <h1>Escolha sua marca favorita na Pods Dugee's</h1>
+                    <p>Entre em uma marca para ver os produtos, sabores e consultar disponibilidade direto pelo
+                        WhatsApp.</p>
+                    <a href="#marcas" class="btn">Ver marcas</a>
+                </div>
+
+                <div class="home-carousel" aria-label="Destaques de pods">
+                    <div class="carousel-track">
+                        <div class="carousel-card">
+                            <img src="img/simbololost.png" alt="Lost Mary em destaque">
+                            <h3>Lost Mary</h3>
+                            <p>Sabores intensos e modelos premium.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/ELF_BAR_LOGO.webp" alt="Elf Bar em destaque">
+                            <h3>Elf Bar</h3>
+                            <p>Opções frutadas, doces e ice.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/ignite_logo.webp" alt="Ignite em destaque">
+                            <h3>Ignite</h3>
+                            <p>Visual forte e puxada suave.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/logo_oxbar.webp" alt="OXBAR em destaque">
+                            <h3>OXBAR</h3>
+                            <p>Design moderno e várias opções ice.</p>
+                        </div>
+
+                        <div class="carousel-card">
+                            <img src="img/simbololost.png" alt="Lost Mary em destaque">
+                            <h3>Lost Mary</h3>
+                            <p>Sabores intensos e modelos premium.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/ELF_BAR_LOGO.webp" alt="Elf Bar em destaque">
+                            <h3>Elf Bar</h3>
+                            <p>Opções frutadas, doces e ice.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/ignite_logo.webp" alt="Ignite em destaque">
+                            <h3>Ignite</h3>
+                            <p>Visual forte e puxada suave.</p>
+                        </div>
+                        <div class="carousel-card">
+                            <img src="img/logo_oxbar.webp" alt="OXBAR em destaque">
+                            <h3>OXBAR</h3>
+                            <p>Design moderno e várias opções ice.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="about" id="about">
+            <h2 class="title">Sobre <span>nós</span></h2>
+            <div class="row">
+                <div class="container-image"><img src="img/Capa do P7.png" alt="Arte promocional Pods Dugee's"></div>
+                <div class="content">
+                    <h2>Compra simples e rápida</h2>
+                    <p>Organizamos as marcas em páginas separadas para facilitar sua busca por modelos e sabores.</p>
+                    <p>Consulte sempre o estoque pelo WhatsApp antes de finalizar a compra.</p>
+                    <a href="#marcas" class="btn">Ver marcas</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="modelos" id="marcas">
+            <h2 class="title">Nossas <span>marcas</span></h2>
+            <p class="section-description">Clique em uma marca para abrir uma página com os produtos daquela linha.</p>
+            <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+            <div class="box-container">
+                <a href="lostmary.html" class="box box-link" data-search="lost mary mo10000 mo20000 mt35000 mo5000">
+                    <img src="img/simbololost.png" alt="Lost Mary" loading="lazy">
+                    <h3>Lost Mary</h3>
+                    <p class="product-info">Pods com design moderno, puxada suave e sabores intensos.</p>
+                    <span class="btn">Ver produtos</span>
+                </a>
+                <a href="elfbar.html" class="box box-link" data-search="elf bar te30k trio ice king">
+                    <img src="img/ELF_BAR_LOGO.webp" alt="Elf Bar" loading="lazy">
+                    <h3>Elf Bar</h3>
+                    <p class="product-info">Linha popular com opções frutadas, doces, mentoladas e modelos com display.
+                    </p>
+                    <span class="btn">Ver produtos</span>
+                </a>
+                <a href="ignite.html" class="box box-link" data-search="ignite pod premium">
+                    <img src="img/ignite_logo.webp" alt="Ignite" loading="lazy">
+                    <h3>Ignite</h3>
+                    <p class="product-info">Pods premium com visual forte e sabores marcantes.</p>
+                    <span class="btn">Ver produtos</span>
+                </a>
+                <a href="oxbar.html" class="box box-link" data-search="oxbar">
+                    <img src="img/logo_oxbar.webp" alt="OXBAR" loading="lazy">
+                    <h3>OXBAR</h3>
+                    <p class="product-info">Modelos estilosos, modernos e com várias opções ice.</p>
+                    <span class="btn">Ver produtos</span>
+                </a>
+            </div>
+        </section>
+        <section id="contato" class="contato">
+            <h2 class="title">Entre em <span>contato</span></h2>
+            <p>Chame no WhatsApp para consultar estoque, valores, sabores e entrega.</p>
+            <a href="https://wa.me/5511947891435?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20os%20pods%20dispon%C3%ADveis."
+                class="btn" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+            <p class="age-warning">Venda destinada somente para maiores de 18 anos.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="img/simbolo.png" alt="Logo Pods Dugee's">
+                <h3>Pods Dugee's</h3>
+                <p>Atendimento rápido pelo WhatsApp. Venda somente para maiores de 18 anos.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Contato</h4>
+                <a href="https://wa.me/5511947891435" target="_blank" rel="noopener noreferrer">WhatsApp: +55 11
+                    94789-1435</a>
+                <a href="tel:+5511947891435">Ligar: +55 11 94789-1435</a>
+                <a href="https://instagram.com/podsdugee.01" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+            <div class="footer-column">
+                <h4>Navegação</h4>
+                <a href="index.html#home">Home</a>
+                <a href="index.html#marcas">Marcas</a>
+                <a href="index.html#about">Sobre</a>
+                <a href="index.html#contato">Contato</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Pods Dugee's. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <a class="whatsapp-float" aria-label="Chamar no WhatsApp"
+        href="https://wa.me/5511947891435?text=Ol%C3%A1%2C%20gostaria%20de%20ver%20os%20pods%20dispon%C3%ADveis%20na%20Pods%20Dugee%27s."
+        target="_blank" rel="noopener noreferrer">
+        WhatsApp
+    </a>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="close" type="button" aria-label="Fechar imagem">&times;</button>
+        <img class="lightbox-img" id="lightbox-img" alt="Imagem ampliada">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
